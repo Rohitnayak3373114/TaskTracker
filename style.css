@@ -1,0 +1,35 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+.sidebar {
+    width: 250px;
+    background-color: #203258;
+    color: white;
+    padding: 25px;
+}
+.sidebar h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+.main-content {
+    flex: 1;
+    padding: 30px;
+    background-color:#f4f6fa;
+}
+.main-content h1{
+    font-size:28px;
+    color:#182238;
+    margin-bottom:20px;
+}
+.sidebar-nav{
+    display:flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
