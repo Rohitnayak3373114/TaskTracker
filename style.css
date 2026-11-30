@@ -33,3 +33,44 @@
     gap: 10px;
 
 }
+.sidebar-nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 12px 15px;
+    font-size:15px;
+
+}
+.sidebar-nav a:hover {
+    background-color:#142647;
+    color:white;
+   
+
+}
+.sidebar-nav a.active {
+    background-color: #3b82f6;
+    color:white;
+}
+.summary-cards {
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:20px;
+    margin-top:20px;
+}
+.summary-card{
+    background-color:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 2px 8px rgba(0,3,3,0.05);
+}
+.summary-card h3{
+    font-size:16px;
+    color:#64748b;
+    margin-bottom:5px;
+
+}
+.summary-card p{
+    font-size:22px;
+    font-weight:bold;
+    color:#182238;
+
+}
