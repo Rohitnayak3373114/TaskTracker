@@ -9,3 +9,9 @@ addTaskBtn.addEventListener("click",function(){
 closePopupBtn.addEventListener("click",function(){
     popupOverlay.style.display="none";
 });
+popupOverlay.addEventListener("click",function(){
+    if(event.target===popupOverlay){
+        popupOverlay.style.display="none";
+    }
+})
+
