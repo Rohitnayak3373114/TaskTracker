@@ -170,3 +170,43 @@
 
 
 }
+.form-group{
+    margin-bottom:18px;
+
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    color:#334155;
+    font-size:14px;
+    font-weight:600;
+
+
+}
+.popup-W{
+    display:none;
+    position:absolute;
+    background-color:rgb(235, 234, 234);
+    width:200px;
+    max-width:30%;
+    padding:15px;
+    border-radius:12px;
+    right:20px;
+    bottom:20px
+    
+
+
+   
+}
+.close-W{
+    position:absolute;
+    right:7px;
+    top:7px;
+    font-size:25px;
+
+
+}
+.popup-M{
+    display:none
+}
