@@ -199,6 +199,15 @@
 
    
 }
+.popup-hit-area {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    padding: 30px;
+    background: transparent;
+    display: none;
+}
+
 .close-W{
     position:absolute;
     right:7px;
