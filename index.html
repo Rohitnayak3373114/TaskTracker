@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="popup.css">
 </head>
 
 <body>
@@ -64,9 +65,9 @@
 
                     <label for="Daily"><input type="radio" id="Daily" name="period" value="daily">Daily</label>
 
-                    <label for="Weekly"  class="weekly"><input type="radio" name="period" id="weekly" value="Weekly">Weely</label>
+                    <label for="Weekly"  class="weekly"><input type="radio" name="period" id="Weekly" value="Weekly">Weekly</label>
 
-                    <label for="Monthly"><input type="radio" id="Monthly" name="period" value="Monthly">Monthly</label>
+                    <label for="Monthly" class="Monthly"><input type="radio" id="Monthly" name="period" value="Monthly">Monthly</label>
 
                     <label for="Yearly"><input type="radio" id="Yearly" name="period" value="Yearly">Yearly</label>
 
@@ -75,52 +76,55 @@
                         
                             <div class="close-W">&times;</div>
 
-                            <label><input type="checkbox" value="Monday"> Mon</label>
-                            <label><input type="checkbox" value="Tuesday"> Tue</label>
-                            <label><input type="checkbox" value="Wednesday"> Wed</label>
-                            <label><input type="checkbox" value="Thursday"> Thu</label>
-                            <label><input type="checkbox" value="Friday"> Fri</label>
-                            <label><input type="checkbox" value="Saturday"> Sat</label>
-                            <label><input type="checkbox" value="Sunday"> Sun</label>
+                            <label><input type="checkbox" value="Monday"> <span id="W">Mon</span></label>
+                            <label><input type="checkbox" value="Tuesday"> <span id="W">Tue</span></label>
+                            <label><input type="checkbox" value="Wednesday"> <span>Wed</span></label>
+                            <label><input type="checkbox" value="Thursday"> <span>Thu</span></label>
+                            <label><input type="checkbox" value="Friday"> <span>Fri</span></label>
+                            <label><input type="checkbox" value="Saturday"> <span>Sat</span></label>
+                            <label><input type="checkbox" value="Sunday"> <span>Sun</span></label>
                         
                     </div></div>
+                    <div class="popup-hit-area-M">
 
                     <div class="popup-M" >
-                        <div class=close-M">&times;</div>
+                        <div class="close-M">&times;</div>
 
-                        <label><input type="checkbox" value="1"> 1</label>
-                        <label><input type="checkbox" value="2"> 2</label>
-                        <label><input type="checkbox" value="3"> 3</label>
-                        <label><input type="checkbox" value="4"> 4</label>
-                        <label><input type="checkbox" value="5"> 5</label>
-                        <label><input type="checkbox" value="6"> 6</label>
-                        <label><input type="checkbox" value="7"> 7</label>
-                        <label><input type="checkbox" value="8"> 8</label>
-                        <label><input type="checkbox" value="9"> 9</label>
-                        <label><input type="checkbox" value="10"> 10</label>
-                        <label><input type="checkbox" value="11"> 11</label>
-                        <label><input type="checkbox" value="12"> 12</label>
-                        <label><input type="checkbox" value="13"> 13</label>
-                        <label><input type="checkbox" value="14"> 14</label>
-                        <label><input type="checkbox" value="15"> 15</label>
-                        <label><input type="checkbox" value="16"> 16</label>
-                        <label><input type="checkbox" value="17"> 17</label>
-                        <label><input type="checkbox" value="18"> 18</label>
-                        <label><input type="checkbox" value="19"> 19</label>
-                        <label><input type="checkbox" value="20"> 20</label>
-                        <label><input type="checkbox" value="21"> 21</label>
-                        <label><input type="checkbox" value="22"> 22</label>
-                        <label><input type="checkbox" value="23"> 23</label>
-                        <label><input type="checkbox" value="24"> 24</label>
-                        <label><input type="checkbox" value="25"> 25</label>
-                        <label><input type="checkbox" value="26"> 26</label>
-                        <label><input type="checkbox" value="27"> 27</label>
-                        <label><input type="checkbox" value="28"> 28</label>
-                        <label><input type="checkbox" value="29"> 29</label>
-                        <label><input type="checkbox" value="30"> 30</label>
-                        <label><input type="checkbox" value="31"> 31</label>
+                        <label><input class="IM" type="checkbox" value="1"> <span>1</span></label>
+                        <label><input class="IM" type="checkbox" value="2"><span>2</span> </label>
+                        <label><input class="IM" type="checkbox" value="3"> <span>3</span></label>
+                        <label><input class="IM" type="checkbox" value="4"> <span>4</span></label>
+                        <label><input class="IM" type="checkbox" value="5"> <span>5</span></label>
+                        <label><input class="IM" type="checkbox" value="6"> <span>6</span></label>
+                        <label><input class="IM" type="checkbox" value="7"> <span>7</span></label>
+                        <label><input class="IM" type="checkbox" value="8"> <span>8</span></label>
+                        <label><input class="IM" type="checkbox" value="9"> <span>9</span></label>
+                        <label><input class="IM" type="checkbox" value="10"><span>10</span></label>
+                        <label><input class="IM" type="checkbox" value="11"> <span>11</span></label>
+                        <label><input class="IM" type="checkbox" value="12"> <span>12</span></label>
+                        <label><input class="IM" type="checkbox" value="13"> <span>13</span></label>
+                        <label><input class="IM" type="checkbox" value="14"> <span>14</span></label>
+                        <label><input class="IM" type="checkbox" value="15"> <span>15</span></label>
+                        <label><input class="IM" type="checkbox" value="16"> <span>16</span></label>
+                        <label><input class="IM" type="checkbox" value="17"> <span>17</span></label>
+                        <label><input  class="IM" type="checkbox" value="17"> <span>17</span></label>
+                        <label><input  class="IM" type="checkbox" value="17"> <span>17</span></label>
+                        <label><input class="IM" type="checkbox" value="18"> <span>18</span></label>
+                        <label><input class="IM" type="checkbox" value="19"> <span>19</span></label>
+                        <label><input class="IM" type="checkbox" value="20"> <span>20</span></label>
+                        <label><input class="IM" type="checkbox" value="21"> <span>21</span></label>
+                        <label><input class="IM" type="checkbox" value="22"> <span>22</span></label>
+                        <label><input class="IM" type="checkbox" value="23"> <span>23</span></label>
+                        <label><input class="IM" type="checkbox" value="24"> <span>24</span></label>
+                        <label><input class="IM" type="checkbox" value="25"> <span>25</span></label>
+                        <label><input class="IM" type="checkbox" value="26"> <span>26</span></label>
+                        <label><input class="IM" type="checkbox" value="27"> <span>27</span></label>
+                        <label><input class="IM" type="checkbox" value="28"> <span>28</span></label>
+                        <label><input class="IM" type="checkbox" value="29"> <span>29</span></label>
+                        <label><input class="IM" type="checkbox" value="30"> <span>30</span></label>
+                        <label><input class="IM" type="checkbox" value="31"> <span>31</span></label>
 
-                    </div>
+                    </div></div>
 
                     <button type="button" class="save-btn">
                         Save Task

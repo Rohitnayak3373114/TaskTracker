@@ -7,6 +7,10 @@ const closePopupBtn = document.querySelector(".close-popup");
  const popupHitArea = document.querySelector(".popup-hit-area");
  const closeW=document.querySelector(".close-W");
   const popupBox= document.querySelector(".popup-box");
+  const MonthlyTap = document.querySelector(".Monthly");
+const popupM = document.querySelector(".popup-M");
+const closeM = document.querySelector(".close-M");
+const popupHitAreaM = document.querySelector(".popup-hit-area-M");
 
 addTaskBtn.addEventListener("click",function(){
     popupOverlay.style.display="flex";
@@ -43,6 +47,27 @@ document.addEventListener("click", function(event) {
         !WeeklyTap.contains(event.target)
     ) {
         popupW.style.display = "none";
+    }
+
+});
+MonthlyTap.addEventListener("click", function(event) {
+
+    event.stopPropagation();
+     popupHitAreaM.style.display = "block";
+
+    popupM.style.display = "flex";
+
+});
+
+closeM.addEventListener("click", function() {
+
+    popupM.style.display = "none";
+
+});
+popupM.addEventListener("click", function(event) {
+
+    if (event.target === popupM) {
+        popupM.style.display = "none";
     }
 
 });
