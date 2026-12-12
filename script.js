@@ -29,6 +29,8 @@ popupOverlay.addEventListener("click",function(){
 
     popupHitArea.style.display = "block";
      popupW.style.display="block";
+      popupHitAreaM.style.display = "none";
+    popupM.style.display = "none";
  });
  closeW.addEventListener("click",function(){
      popupW.style.display="none";
@@ -56,6 +58,8 @@ MonthlyTap.addEventListener("click", function(event) {
      popupHitAreaM.style.display = "block";
 
     popupM.style.display = "flex";
+    popupHitArea.style.display = "none";
+    popupW.style.display = "none";
 
 });
 

@@ -75,7 +75,7 @@
 .popup-W{
     display:none;
     position:absolute;
-    background-color:rgb(235, 234, 234);
+    background-color:rgb(252, 252, 252);
     width:100px;
     height:200px;
     max-width:200%;
@@ -83,7 +83,9 @@
     border-radius:12px;
     right:60px;
     bottom:0px;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
     z-index:1001;
+
     
 
 
@@ -103,6 +105,7 @@
     right:7px;
     top:7px;
     font-size:25px;
+    cursor:pointer;
 
 
 }
@@ -124,6 +127,8 @@
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
     z-index: 1001;
+    
+
 }
 .popup-hit-area-M {
     position: absolute;
@@ -138,6 +143,8 @@
     right:7px;
     top:7px;
     font-size:25px;
+    cursor:pointer;
+
 
 
 }
@@ -167,4 +174,33 @@ span {
 input:focus-visible+span{
     outline:2px dashed gray;
 }
+.Day {
+    display:inline-block;
+    width:42px;
+    line-height:15px;
+     border-radius:50px;
+    border:2px solid transparent;
+    text-align:center;
+    
+    
+
+
+
+}
+.IMD{
+    position:absolute;
+    opacity:0;
+}
+.IMD:checked+.Day{
+    border-color:#1f6eff;
+    background:rgb(190, 227, 252)
+   
+
+
+
+}
+input:focus-visible+.Day{
+    outline:2px dashed gray;
+}
+
 
