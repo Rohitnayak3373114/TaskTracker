@@ -34,7 +34,7 @@
 }
 .popup-box{
     position:relative;
-    background-color:white;
+    background-color:rgb(252, 252, 252);
     width:400px;
     max-width:90%;
     padding:30px;
@@ -42,12 +42,21 @@
 
 
 }
-#task-name{
-    border-radius:20px;
+input{
+    padding:8px 12px;
+    outline:none;
+     transition:border-color 0.2s ease; 
+}
+input:focus{
+    border-color:#007bff;
+}
+
+.task-name{
+     border-radius:10px;
     width:300px;
     height:27px;
-    border-color:#fafbfc;
-    box-shadow:0 2px 9px rgb(117, 117, 117);
+    border:2px solid #fff;
+    box-shadow:0 2px 9px rgb(167, 167, 167); 
 }
 .popup-box h2{
     color:#182238;
