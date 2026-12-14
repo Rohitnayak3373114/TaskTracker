@@ -42,11 +42,19 @@
 
 
 }
+#task-name{
+    border-radius:20px;
+    width:300px;
+    height:27px;
+    border-color:#fafbfc;
+    box-shadow:0 2px 9px rgb(117, 117, 117);
+}
 .popup-box h2{
     color:#182238;
     margin-bottom:20px;
 
 }
+
 .close-popup{
     position:absolute;
     top:15px;
