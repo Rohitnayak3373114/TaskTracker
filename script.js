@@ -17,6 +17,7 @@ const popupHitAreaM = document.querySelector(".popup-hit-area-M");
 
 addTaskBtn.addEventListener("click",function(){
     popupOverlay.style.display="flex";
+    popupOverlay.style.transition="0.2s ease";
 });
 closePopupBtn.addEventListener("click",function(){
     popupOverlay.style.display="none";

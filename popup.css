@@ -219,5 +219,12 @@ input:focus-visible+span{
 input:focus-visible+.Day{
     outline:2px dashed gray;
 }
+.next-btn{
+   position:relative;
+   left:120px;
+   height:40px;
+   width:80px;
+   font-size:15px
+}
 
 
